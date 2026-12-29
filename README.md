@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="keyword_extractor_forensic_suit — Project Banner" />
+</p>
+
 # Keyword Extractor — Digital Forensic Suite
 
 ## Detailed Summary
